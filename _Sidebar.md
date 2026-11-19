@@ -1,0 +1,4 @@
+- [Главная](https://github.com/huksleva/cinema/wiki)
+- [Запуск](https://github.com/huksleva/cinema/wiki/Запуск)
+- [Работа в 1С](https://github.com/huksleva/cinema/wiki/Работа-в-1С)
+- [Разработка](https://github.com/huksleva/cinema/wiki/Разработка)
